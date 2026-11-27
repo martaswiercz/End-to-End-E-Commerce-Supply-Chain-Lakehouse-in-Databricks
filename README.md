@@ -102,7 +102,7 @@ During initial data profiling, several critical data quality and modeling traps 
 ![Databricks Dashboard](assets/dashboard_overview.png)
 
 ### Delta Lake Audit & Time Travel (`DESCRIBE HISTORY`)
-![Delta History](assets/delta_history.png)
+![Delta History](assetss/delta_history.png)
 
 ---
 
